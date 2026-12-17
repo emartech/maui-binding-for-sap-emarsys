@@ -24,7 +24,7 @@
 
   <!-- Reference the Android binding dependencies -->
   <PropertyGroup Condition="$(TargetFramework.Contains('android'))">
-    <DependenciesPath>..\..\android\native\emarsys\bin\Release\net9.0-android\outputs\deps</DependenciesPath>
+    <DependenciesPath>..\..\android\native\emarsys\build\deps</DependenciesPath>
     <EmarsysSDKVersion>3.11.3</EmarsysSDKVersion>
   </PropertyGroup>
   <ItemGroup Condition="$(TargetFramework.Contains('android'))">

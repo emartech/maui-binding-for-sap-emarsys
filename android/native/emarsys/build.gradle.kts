@@ -57,7 +57,7 @@ dependencies {
 project.afterEvaluate {
     tasks.register<Copy>("copyDeps") {
         from(configurations["copyDependencies"])
-        into("${buildDir}/outputs/deps")
+        into("${projectDir}/build/deps")
     }
     tasks.named("preBuild") { finalizedBy("copyDeps") }
 }

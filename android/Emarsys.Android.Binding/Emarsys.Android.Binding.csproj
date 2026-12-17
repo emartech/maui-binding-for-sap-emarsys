@@ -18,19 +18,13 @@
 
   <!-- Reference to Android project -->
   <ItemGroup>
-    <NLIGradleProjectReference Include="../native" >
+    <AndroidGradleProject Include="../native/build.gradle.kts">
       <ModuleName>emarsys</ModuleName>
       <!-- Metadata applicable to @(AndroidLibrary) will be used if set, otherwise the following defaults will be used:
       <Bind>true</Bind>
       <Pack>true</Pack>
       -->
-    </NLIGradleProjectReference>
-  </ItemGroup>
-
-  <!-- Reference to NuGet for building bindings -->
-  <ItemGroup>
-    <PackageReference Include="CommunityToolkit.Maui.NativeLibraryInterop.BuildTasks"
-      Version="0.0.1-pre1" />
+    </AndroidGradleProject>
   </ItemGroup>
 
   <ItemGroup>
