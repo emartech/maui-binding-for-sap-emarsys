@@ -40,12 +40,12 @@ tasks.withType<Test> {
 
 dependencies {
     // Add package dependency for binding library
-    implementation("com.emarsys:emarsys-sdk:3.11.3")
-    implementation("com.emarsys:emarsys-firebase:3.11.3")
+    implementation("com.emarsys:emarsys-sdk:3.12.0")
+    implementation("com.emarsys:emarsys-firebase:3.12.0")
 
     // Copy dependencies for binding library
-    "copyDependencies"("com.emarsys:emarsys-sdk:3.11.3")
-    "copyDependencies"("com.emarsys:emarsys-firebase:3.11.3")
+    "copyDependencies"("com.emarsys:emarsys-sdk:3.12.0")
+    "copyDependencies"("com.emarsys:emarsys-firebase:3.12.0")
 
     // Test dependencies
     testImplementation("junit:junit:4.13.2")
@@ -57,7 +57,7 @@ dependencies {
 project.afterEvaluate {
     tasks.register<Copy>("copyDeps") {
         from(configurations["copyDependencies"])
-        into("${buildDir}/outputs/deps")
+        into("${projectDir}/build/deps")
     }
     tasks.named("preBuild") { finalizedBy("copyDeps") }
 }

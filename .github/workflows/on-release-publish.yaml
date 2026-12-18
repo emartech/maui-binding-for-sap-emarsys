@@ -35,9 +35,11 @@ jobs:
     uses: ./.github/workflows/publish-github-packages.yaml
     secrets: inherit
 
-  # To enable NuGet publishing, uncomment the following lines
-  # publish-nuget:
-  #   name: Publish to NuGet
-  #   needs: [build-nuget-package, build-sample-apps]
-  #   uses: ./.github/workflows/publish-nuget.yaml
-  #   secrets: inherit
+  publish-nuget:
+    name: Publish to NuGet
+    needs: [build-nuget-package, build-sample-apps]
+    uses: ./.github/workflows/publish-nuget.yaml
+    secrets: inherit
+    permissions:
+      contents: read
+      id-token: write

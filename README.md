@@ -3,7 +3,7 @@
 ## MAUI Binding for SAP Emarsys
 
 The currently supported platforms are iOS and Android.
-For further informations about how to use the MAUI Binding please visit our [Documentation](https://github.com/emartech/maui-binding-for-sap-emarsys/wiki)
+For further informations about how to use the MAUI Binding please visit our [Documentation](https://github.com/emartech/maui-binding-for-sap-emarsys/wiki).
 
 The MAUI Binding for SAP Emarsys is the official binding to help integrate Emarsys into your MAUI application. 
 On this page we won't go into details about how the underlying Emarsys SDK works and how the supported features can be used.
