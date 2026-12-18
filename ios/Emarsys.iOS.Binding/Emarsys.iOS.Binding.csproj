@@ -44,10 +44,4 @@
       <Visible>false</Visible>
     </NativeReference>
   </ItemGroup>
-
-  <!-- Reference to NuGet for building bindings -->
-  <ItemGroup>
-    <PackageReference Include="CommunityToolkit.Maui.NativeLibraryInterop.BuildTasks"
-      Version="0.0.1-pre1" />
-  </ItemGroup>
 </Project>

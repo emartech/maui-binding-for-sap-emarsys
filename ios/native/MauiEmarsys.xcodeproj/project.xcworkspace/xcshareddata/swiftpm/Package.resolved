@@ -6,8 +6,8 @@
       "kind": "remoteSourceControl",
       "location": "https://github.com/emartech/ios-emarsys-sdk.git",
       "state": {
-        "revision": "a9932228e05569feb919f7e8ed0e2b8490728a93",
-        "version": "3.10.2"
+        "revision": "7d5222dcc01dc01d888c916401bbdd7349851d1d",
+        "version": "3.11.0"
       }
     }
   ],
