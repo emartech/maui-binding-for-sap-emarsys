@@ -9,11 +9,9 @@ jobs:
     name: Publish to NuGet
     permissions:
       contents: read
-      # id-token: write is required to release using the trusted publisher
       id-token: write
     runs-on: macos-latest
-    # The GitHub Actions Environment configured for the trusted publisher
-    environment: nuget:Maui.Binding.SAP.Emarsys
+    environment: nuget:SAP.Emarsys.Maui.Binding
 
     steps:
 
@@ -28,7 +26,6 @@ jobs:
         with:
           dotnet-version: '9.0.x'
 
-      # Get a short-lived NuGet API key via OIDC (Trusted Publishing)
       - name: NuGet login (OIDC → temp API key)
         uses: NuGet/login@v1
         id: login
