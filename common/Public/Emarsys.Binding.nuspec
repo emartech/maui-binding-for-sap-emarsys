@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
   <metadata>
-    <id>Maui.Binding.SAP.Emarsys</id>
+    <id>SAP.Emarsys.Maui.Binding</id>
     <version>1.0.0</version>
     <authors>Emarsys</authors>
     <description>MAUI Binding for SAP Emarsys.</description>
