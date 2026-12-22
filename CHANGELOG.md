@@ -1,5 +1,6 @@
 # 1.0.0
 ## What's changed
+* **Breaking:** Renamed the NuGet package from `Maui.Binding.SAP.Emarsys` to `SAPSE.Emarsys.Maui.Binding`
 * Updated underlying [iOS Emarsys SDK](https://github.com/emartech/ios-emarsys-sdk/releases/tag/3.11.0) to 3.11.0
 * Updated underlying [Android Emarsys SDK](https://github.com/emartech/android-emarsys-sdk/releases/tag/3.12.0) to 3.12.0
 

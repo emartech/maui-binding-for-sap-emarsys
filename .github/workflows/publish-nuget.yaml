@@ -11,7 +11,7 @@ jobs:
       contents: read
       id-token: write
     runs-on: macos-latest
-    environment: nuget:SAP.Emarsys.Maui.Binding
+    environment: nuget:SAPSE.Emarsys.Maui.Binding
 
     steps:
 
